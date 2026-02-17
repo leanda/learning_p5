@@ -1,0 +1,19 @@
+{
+  "name": "learning_p5",
+  "version": "1.0.0",
+  "description": "A repository of p5.js sketches created whilst following along with [@shiffman](https://github.com/shiffman) tutorials from the [The Coding Train](https://www.youtube.com/user/shiffman) YouTube channel.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:30673/git/leanda/learning_p5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^10.0.0"
+  }
+}
